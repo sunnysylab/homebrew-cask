@@ -1,5 +1,3 @@
-# frozen_string_literal: true
-
 cask "ua-connect" do
   version "1.9.3,3637"
   sha256 "870d19bb16c98799599c930232745ffebf9adb23bfbfe19900ec4c9fb51d0099"
