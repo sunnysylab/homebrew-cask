@@ -21,7 +21,11 @@ cask "codex" do
 
   depends_on formula: "ripgrep"
 
-  binary "codex-#{arch}-#{os}", target: "codex"
+  codex_bin = "codex-#{arch}-#{os}"
+
+  binary codex_bin, target: "codex"
+
+  generate_completions_from_executable codex_bin, "completion", base_name: "codex"
 
   zap rmdir: "~/.codex"
 end
